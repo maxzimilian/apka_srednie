@@ -1,0 +1,23 @@
+{
+    "kolo": "",
+    "subjects": [
+        {
+            "name": "teoria sterowania",
+            "ects": "6",
+            "components": [
+                {
+                    "selected": true,
+                    "grade": "3"
+                },
+                {
+                    "selected": true,
+                    "grade": "3"
+                },
+                {
+                    "selected": true,
+                    "grade": "3"
+                }
+            ]
+        }
+    ]
+}
